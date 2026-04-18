@@ -1,0 +1,118 @@
+configurando o ambiente de desenvolvimento para angular:
+instalar o nodeJS
+https://nodejs.org/en
+get Node.js
+windows installer(.msl)
+baixa um instalador
+node-v24.14.0-x64
+executar next next next
+
+instalar o gitbashhere
+https://gitforwindows.org/
+download instalador
+Git-2.53.0.2-64-bit
+next next next
+
+instalar visual studio code
+https://code.visualstudio.com/
+download instalador
+VSCodeUserSetup-x64-1.112.0
+next next next
+
+dentro da pasta angular dentro
+(bd) gitbashhere
+ver versao node 
+node -v
+v24.14.0
+npm -v
+agora um comando para atualizar o npm ultima versao
+npm install -g rpm
+npm -v
+11.12.0
+
+instalar o angular
+npm install -g @angular/cli
+(sempre quando sair a versao nova tem que dar esse comando)
+verificar a versao do angular
+ng version
+
+criar o primeiro projeto
+ng new web-clientes
+deixar habilitado css (setasobe e desce)
+do you wnat to enable server --> n
+which AI tools --> none
+cd web-clientes
+code . (abrir o proejto no visual code)
+clicar a esquerda extenions
+escolher pesquisar
+angular language service
+dracula
+material marketplace (material icon theme)
+executar o projeto no terminal onde deu o comando code.
+ng s -o
+responder y na pergunta
+deletou toda a pagina de exemplo app.html src\app
+entrou no intellig 
+abrir
+api-clientes
+começar a escrever a página html de entrada de dados
+
+https://getbootstrap.com
+pesquisar vários modelos de html+css
+
+entrar no terminal gitbashhere
+dar ctrl+c
+para instalar o bootstrap 
+npm install --save bootstrap 
+
+no arquivo angular.json
+            "styles": [
+              "src/styles.css",
+acrescentar:
+              "node_modules/bootstrap/dist/css/bootstrap.min.css"
+não esquecer da virgula
+
+executar o projeto novamente
+ng s -o
+escrever o formulario css html
+
+entrar app.ts para começar o javascript ou typescript
+adicionar 3 bibliotecas no arquivo
+  imports:   [FormsModule,
+  CommonModule, 
+  ReactiveFormsModule
+  ],
+habilitar, colocar uma configuração no arlquivo app.config.ts
+  providers: [
+    provideBrowserGlobalErrorListeners(),
+    provideRouter(routes),
+    provideHttpClient()
+  ]
+
+executar a API no intellig antes de executar o frontend
+criar um pacote em br.com.c....api_clientes para autorizar
+receber a porta 8080 localhost 4200 do angular
+configuration
+criar a classe CorsConfiguration
+-----------------------------------------
+18/04/2026
+(bd) na pasta angular 
+git bash here
+npm install
+code .
+ng s -o
+
+link para pegar alerts e outras coisas bootstrap
+https://getbootstrap.com/docs/5.3/components/alerts/#examples
+
+incluido no angular.json styles
+para usar efeitos de abrir fechar etc
+            "scripts": [
+              "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"
+
+sempre que alterar esse arquivo dar ctrl+c  no terminal
+depois dar novamente
+ng s -o
+
+criar uma funcao excluir
+1) vai no app.ts
